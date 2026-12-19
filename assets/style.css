@@ -1,0 +1,181 @@
+/* Aidan Gurvitch portfolio
+   Font: Manrope. Colors: ink navy, royal blue, dandelion. Light theme for everyone. */
+:root {
+  --ink: #141f4a;
+  --royal: #3355d6;
+  --royal-hover: #2442b8;
+  --dandelion: #f5c518;
+  --bg: #f7f8fb;
+  --card: #ffffff;
+  --text: #1a2038;
+  --muted: #5d6580;
+  --line: #e2e5ee;
+  --tile: #141f4a;
+  --tile-text: #ffffff;
+  --font: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.65;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+a { color: var(--royal); text-decoration: none; font-weight: 600; }
+a:hover { color: var(--royal-hover); text-decoration: underline; }
+
+/* Header */
+.site-header { background: var(--ink); }
+.site-header .inner {
+  max-width: 1120px; margin: 0 auto; padding: 20px 24px;
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 28px;
+}
+.site-name { font-size: 26px; font-weight: 800; color: #fff; letter-spacing: -0.3px; }
+.site-name:hover { color: #fff; text-decoration: none; }
+.site-nav { display: flex; gap: 24px; flex-wrap: wrap; }
+.site-nav a { color: rgba(255, 255, 255, 0.72); font-size: 16px; font-weight: 600; padding-bottom: 4px; border-bottom: 3px solid transparent; }
+.site-nav a:hover { color: #fff; text-decoration: none; }
+.site-nav a.active { color: #fff; border-bottom-color: var(--dandelion); }
+
+/* Layout */
+main { flex: 1; width: 100%; }
+.container { max-width: 1120px; margin: 0 auto; padding: 52px 24px 72px; }
+.narrow { max-width: 800px; margin: 0 auto; }
+h1, h2, h3 { line-height: 1.2; letter-spacing: -0.3px; }
+h1 { font-size: 38px; font-weight: 800; margin: 0 0 10px; }
+h2 { font-size: 24px; font-weight: 800; margin: 40px 0 12px; }
+h3 { font-size: 19px; font-weight: 700; margin: 0 0 4px; }
+p { margin: 0 0 16px; }
+.page-intro { color: var(--muted); font-size: 18px; margin-bottom: 36px; }
+
+/* Home */
+.about { display: grid; grid-template-columns: 230px 1fr; gap: 48px; align-items: start; }
+.headshot {
+  width: 230px; height: 230px; border-radius: 50%; object-fit: cover; display: block;
+  border: 5px solid var(--card); box-shadow: 0 4px 20px rgba(10, 20, 60, 0.18);
+}
+.contact-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+.btn { display: inline-block; padding: 10px 18px; border-radius: 8px; font-size: 15px; font-weight: 700; border: 2px solid var(--royal); }
+.btn:hover { text-decoration: none; }
+.btn.primary { background: var(--royal); color: #fff; }
+.btn.primary:hover { background: var(--royal-hover); border-color: var(--royal-hover); color: #fff; }
+.btn.outline { background: transparent; color: var(--royal); }
+.btn.outline:hover { background: var(--royal); color: #fff; }
+
+/* Project cards */
+.section-label { font-size: 22px; font-weight: 800; margin: 56px 0 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 32px; }
+.card {
+  display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line);
+  border-radius: 14px; overflow: hidden; color: var(--text); font-weight: 400;
+}
+a.card { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+a.card:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(10, 20, 60, 0.14); text-decoration: none; color: var(--text); }
+.tile {
+  aspect-ratio: 16 / 10; background: var(--tile); color: var(--tile-text);
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  padding: 20px; font-size: 20px; font-weight: 800; line-height: 1.25; overflow: hidden;
+}
+.tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tile.has-img { padding: 0; }
+.card-body { padding: 16px 18px 18px; }
+.card-body .when { font-size: 13px; color: var(--muted); font-weight: 600; }
+.card-body h3 { margin: 2px 0 6px; }
+.card-body p { font-size: 15px; color: var(--muted); margin: 0; line-height: 1.55; }
+.card-body .more { display: inline-block; margin-top: 10px; font-size: 14px; font-weight: 700; color: var(--royal); }
+.badge {
+  display: inline-block; font-size: 12px; font-weight: 700; background: var(--dandelion); color: #3a2f00;
+  border-radius: 999px; padding: 1px 9px; margin-left: 6px; vertical-align: 2px;
+}
+
+/* Project page */
+.project-sub { font-size: 20px; color: var(--muted); margin: 0 0 18px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
+.meta .date { color: var(--muted); font-size: 15px; font-weight: 600; margin-right: 6px; }
+.tag { font-size: 13px; font-weight: 700; background: var(--line); color: var(--text); border-radius: 999px; padding: 3px 12px; }
+.links { display: flex; gap: 12px; flex-wrap: wrap; margin: 20px 0 8px; }
+ul.clean { padding-left: 20px; margin: 0 0 16px; }
+ul.clean li { margin-bottom: 8px; }
+.back { display: inline-block; margin-top: 40px; }
+
+/* Experience */
+.job {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px;
+  margin-bottom: 22px; display: grid; grid-template-columns: 200px 1fr; gap: 0 26px; align-items: start;
+}
+.job .tile { aspect-ratio: 4 / 3; border-radius: 10px; font-size: 17px; }
+.job .org { color: var(--royal); font-weight: 700; }
+.job .dates { font-size: 14px; color: var(--muted); font-weight: 600; margin-bottom: 12px; }
+.job ul { margin: 0; padding-left: 20px; }
+.job li { margin-bottom: 7px; }
+
+/* Resume */
+.resume-top { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 26px; }
+.resume-top h1 { margin: 0; }
+.block { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 26px 30px; margin-bottom: 22px; }
+.block h2 { margin: 0 0 14px; font-size: 20px; padding-bottom: 8px; border-bottom: 2px solid var(--line); }
+.row { display: flex; justify-content: space-between; gap: 6px 16px; flex-wrap: wrap; }
+.row .r { color: var(--muted); font-size: 15px; font-weight: 600; }
+.item { margin-bottom: 14px; }
+.item:last-child { margin-bottom: 0; }
+.item .sub { color: var(--muted); font-size: 15px; }
+.skills { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--line); background: var(--card); }
+.site-footer .inner {
+  max-width: 1120px; margin: 0 auto; padding: 22px 24px; display: flex; justify-content: space-between;
+  flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 14px;
+}
+.site-footer a { color: var(--muted); }
+
+@media (max-width: 720px) {
+  body { font-size: 16px; }
+  .site-name { font-size: 22px; }
+  .site-nav { gap: 16px; }
+  .site-nav a { font-size: 15px; }
+  .about { grid-template-columns: 1fr; gap: 24px; }
+  .headshot { width: 170px; height: 170px; }
+  h1 { font-size: 30px; }
+  .container { padding: 34px 18px 52px; }
+  .job { grid-template-columns: 1fr; gap: 16px 0; padding: 16px; }
+  .job .tile { aspect-ratio: 16 / 9; }
+  .block { padding: 20px; }
+}
+.job .tile.has-img { border: 1px solid var(--line); }
+
+/* Card cover that should show its top (thesis poster title) */
+.tile img.top { object-position: top center; }
+
+/* Slide viewer */
+.viewer { margin: 8px 0 12px; outline: none; }
+.viewer .track {
+  display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  border-radius: 12px; border: 1px solid var(--line); background: var(--card); scrollbar-width: none;
+}
+.viewer .track::-webkit-scrollbar { display: none; }
+.viewer .slide { flex: 0 0 100%; min-width: 0; margin: 0; scroll-snap-align: start; }
+.viewer .slide img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; display: block; }
+.viewer .controls { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 12px; }
+.viewer button {
+  width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--royal); background: var(--card);
+  color: var(--royal); font-size: 18px; font-weight: 800; cursor: pointer; font-family: var(--font);
+}
+.viewer button:hover { background: var(--royal); color: #fff; }
+.viewer .count { font-weight: 700; color: var(--muted); min-width: 64px; text-align: center; }
+.viewer:focus-visible .track { box-shadow: 0 0 0 3px var(--royal); }
+
+/* Poster */
+.poster img { width: 100%; display: block; border-radius: 12px; border: 1px solid var(--line); }
+.hint { font-size: 14px; color: var(--muted); margin-top: 8px; }
+
+/* Paper pages (portrait) */
+.viewer.paper { max-width: 640px; margin-left: auto; margin-right: auto; }
+.viewer.paper .slide img { aspect-ratio: 8.5 / 11; }
+.card .tile.has-img { border-bottom: 1px solid var(--line); }

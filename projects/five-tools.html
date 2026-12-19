@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Quantifying the Five Tools of Baseball | Aidan Gurvitch</title>
+<meta name="description" content="Grading hitters on the classic scouting tools with machine learning">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="site-name" href="../index.html">Aidan Gurvitch</a>
+  <nav class="site-nav"><a href="../index.html">Home</a><a href="../projects.html" class="active">Projects</a><a href="../experience.html">Experience</a><a href="../resume.html">Resume</a></nav>
+</div></header>
+<main>
+<div class="container"><div class="narrow">
+  <h1>Quantifying the Five Tools of Baseball</h1>
+  <p class="project-sub">Grading hitters on the classic scouting tools with machine learning</p>
+  <div class="meta"><span class="date">March 2026</span><span class="tag">R</span><span class="tag">Shiny</span><span class="tag">XGBoost</span><span class="tag">Hierarchical clustering</span></div>
+  <div class="links"><a class="btn primary" href="https://1t88ki-aidan-gurvitch.shinyapps.io/FiveTool/" target="_blank" rel="noopener">Launch the app</a></div>
+  <h2>Summary</h2>
+  <p>Scouts have graded hitters on the same five tools for decades: hitting for average, hitting for power, speed, arm, and glove. I've always been drawn to the mechanical and developmental side of the game, and I wanted to see whether the five-tool lens held up once you ran the numbers.</p>
+  <h2>How it works</h2>
+  <ul class="clean">
+    <li><strong>Tool grades.</strong> Each tool gets its own XGBoost model, built on process data (the underlying skill measures) instead of on-field outcomes. Every hitter ends up with a grade for all five tools.</li>
+    <li><strong>Archetypes.</strong> With those grades in hand, hierarchical clustering sorts hitters into archetypes, so players with similar tool profiles land together.</li>
+    <li><strong>The app.</strong> Everything runs in a full-stack R Shiny app that I built, covering the data pipeline, the modeling, and the front end. I didn't build the underlying data, just the models and the tool on top of it.</li>
+  </ul>
+  <h2>Where it's been</h2>
+  <p>I presented the project at The Ohio State University Sport Analytics Conference in March 2026, in front of a room of sport industry professionals.</p>
+  <h2>The presentation</h2>
+  <div class="viewer" data-count="10">
+  <div class="track"><figure class="slide"><img src="../assets/img/slides/five-tools/s-01.jpg" alt="Quantifying the Five Tools of Baseball, slide 1" loading="lazy"></figure><figure class="slide"><img src="../assets/img/slides/five-tools/s-02.jpg" alt="Quantifying the Five Tools of Baseball, slide 2" loading="lazy"></figure><figure class="slide"><img src="../assets/img/slides/five-tools/s-03.jpg" alt="Quantifying the Five Tools of Baseball, slide 3" loading="lazy"></figure><figure class="slide"><img src="../assets/img/slides/five-tools/s-04.jpg" alt="Quantifying the Five Tools of Baseball, slide 4" loading="lazy"></figure><figure class="slide"><img src="../assets/img/slides/five-tools/s-05.jpg" alt="Quantifying the Five Tools of Baseball, slide 5" loading="lazy"></figure><figure class="slide"><img src="../assets/img/slides/five-tools/s-06.jpg" alt="Quantifying the Five Tools of Baseball, slide 6" loading="lazy"></figure><figure class="slide"><img src="../assets/img/slides/five-tools/s-07.jpg" alt="Quantifying the Five Tools of Baseball, slide 7" loading="lazy"></figure><figure class="slide"><img src="../assets/img/slides/five-tools/s-08.jpg" alt="Quantifying the Five Tools of Baseball, slide 8" loading="lazy"></figure><figure class="slide"><img src="../assets/img/slides/five-tools/s-09.jpg" alt="Quantifying the Five Tools of Baseball, slide 9" loading="lazy"></figure><figure class="slide"><img src="../assets/img/slides/five-tools/s-10.jpg" alt="Quantifying the Five Tools of Baseball, slide 10" loading="lazy"></figure></div>
+  <div class="controls"><button class="prev" type="button" aria-label="Previous slide">&larr;</button><span class="count">1 / 10</span><button class="next" type="button" aria-label="Next slide">&rarr;</button></div>
+</div>
+  <a class="back" href="../projects.html">&larr; Back to Projects</a>
+</div></div>
+</main>
+<footer class="site-footer"><div class="inner">
+  <span>&copy; 2026 Aidan Gurvitch</span>
+  <span><a href="mailto:aidangurvitch@gmail.com">Email</a> &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/in/aidan-gurvitch/" target="_blank" rel="noopener">LinkedIn</a> &nbsp;&middot;&nbsp; <a href="../assets/Aidan-Gurvitch-Resume.pdf" target="_blank" rel="noopener">Resume PDF</a></span>
+</div></footer>
+<script src="../assets/viewer.js"></script>
+</body>
+</html>
